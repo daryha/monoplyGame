@@ -3,15 +3,13 @@ import { Wrapper } from "./src/components/wrapper";
 
 export default function Home() {
   return (
-    <div className="">
-      <header>
-        <Header />
-      </header>
+    <>
+      <Header />
       <main className="">
         <Wrapper>
-          <p>Welcome to the Monopoly app!</p>
+          <p></p>
         </Wrapper>
       </main>
-    </div>
+    </>
   );
 }
